@@ -8,7 +8,7 @@ def index():
     return """
     <h1>CI/CD Pipeline Project<h1>
     <p> Это простое Flask-приложение для практики
-    GitHub Actions и Docker.</p>
+    GitHub Actions и Docker!</p>
     """
 
 
